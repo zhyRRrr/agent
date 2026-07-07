@@ -5,7 +5,7 @@ import path from "path"
 import type { Event } from "@opencode-ai/sdk"
 import type { ToolContext } from "@opencode-ai/plugin"
 import { GoalManager } from "../src/goal.ts"
-import { createGoalHooks, renderTranscript, type GoalClient } from "../config/plugin/goal.ts"
+import { createGoalHooks, renderTranscript, type GoalClient } from "../src/plugins/goal.ts"
 
 function tmpdir() {
   return fs.mkdtempSync(path.join(os.tmpdir(), "mimo-goalplugin-"))

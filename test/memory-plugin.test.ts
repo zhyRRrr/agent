@@ -3,7 +3,7 @@ import fs from "fs"
 import os from "os"
 import path from "path"
 import { MemoryStore } from "../src/memory.ts"
-import { createMemoryHooks } from "../config/plugin/memory.ts"
+import { createMemoryHooks } from "../src/plugins/memory.ts"
 import type { ToolContext } from "@opencode-ai/plugin"
 
 const ctx = {} as ToolContext
