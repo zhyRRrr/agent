@@ -1,0 +1,23 @@
+{
+  "name": "mimo-agent",
+  "version": "0.1.0",
+  "description": "A MiMo Code-style AI coding agent built on top of OpenCode: persistent memory, goal-driven autonomous loops, compose workflows, and specialized subagents.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "mimo": "./bin/mimo.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "opencode-ai": "1.17.11",
+    "zod": "4.1.5"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "1.17.11",
+    "@types/bun": "1.2.19",
+    "typescript": "5.8.3"
+  }
+}
